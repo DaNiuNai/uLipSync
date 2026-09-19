@@ -6,8 +6,9 @@
 UCLASS()
 class UULipSyncImportSamplesCommandlet : public UCommandlet
 {
-    GENERATED_BODY()
+	GENERATED_BODY()
+
 public:
-    UULipSyncImportSamplesCommandlet();
-    virtual int32 Main(const FString& Params) override;
+	UULipSyncImportSamplesCommandlet();
+	virtual int32 Main(const FString& Params) override;
 };
