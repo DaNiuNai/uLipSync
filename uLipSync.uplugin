@@ -1,0 +1,17 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "uLipSync",
+  "Description": "MFCC lip sync, calibration, baking and Sequencer integration. Port of hecomi/uLipSync.",
+  "Category": "Animation",
+  "CreatedBy": "uLipSync contributors",
+  "EngineVersion": "5.8.0",
+  "CanContainContent": true,
+  "EnabledByDefault": true,
+  "Modules": [
+    { "Name": "ULipSync", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "ULipSyncEditor", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [{ "Name": "AudioCapture", "Enabled": true }]
+}
